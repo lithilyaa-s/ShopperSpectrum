@@ -1,0 +1,80 @@
+[theme]
+base = "light"
+primaryColor = "#2B2A27"
+backgroundColor = "#F8F7F4"
+secondaryBackgroundColor = "#ECEAE3"
+textColor = "#1C1B19"
+linkColor = "#3B3935"
+borderColor = "#D8D5CC"
+codeBackgroundColor = "#EAE7DF"
+codeTextColor = "#1C1B19"
+
+greenColor = "#2F6B48"
+greenBackgroundColor = "#E5EFE8"
+greenTextColor = "#1E4D31"
+blueColor = "#355C7D"
+blueBackgroundColor = "#E7EEF4"
+blueTextColor = "#213E57"
+orangeColor = "#9C5B25"
+orangeBackgroundColor = "#F4EBE2"
+orangeTextColor = "#6E3D14"
+redColor = "#9E3B3B"
+redBackgroundColor = "#F5E7E7"
+redTextColor = "#6E2323"
+grayColor = "#6B6860"
+
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "10px"
+linkUnderline = false
+paddingTop = "1.25rem"
+paddingBottom = "3rem"
+
+font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'Fraunces':https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+codeFontSize = "0.85rem"
+headingFontSizes = ["34px", "24px", "18px", "16px", "14px", "12px"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 700
+
+chartCategoricalColors = [
+    "#2B2A27",
+    "#6B6860",
+    "#4F635B",
+    "#8C7A5B",
+    "#56667A",
+    "#9E9A90",
+    "#8F5D52",
+]
+chartSequentialColors = [
+    "#F3F1EC",
+    "#E5E2DA",
+    "#D4CFC4",
+    "#BEB8AA",
+    "#A69F90",
+    "#8C8577",
+    "#716B5E",
+    "#575248",
+    "#3E3B33",
+    "#26241F",
+]
+dataframeBorderColor = "#D8D5CC"
+dataframeHeaderBackgroundColor = "#ECEAE3"
+dataframeHeaderTextColor = "#1C1B19"
+
+[theme.sidebar]
+backgroundColor = "#F0EEE8"
+secondaryBackgroundColor = "#E5E2DA"
+codeBackgroundColor = "#E5E2DA"
+textColor = "#1C1B19"
+codeTextColor = "#1C1B19"
+borderColor = "#D8D5CC"
+primaryColor = "#2B2A27"
+linkColor = "#2B2A27"
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
